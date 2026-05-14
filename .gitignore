@@ -1,0 +1,23 @@
+# Keil MDK build outputs
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.lnp
+*.map
+*.lst
+*.build_log.htm
+*_Target_1.dep
+
+# Keil user-specific settings
+*.uvguix.*
+
+# RTE base files
+*.base@*
+
+# Build directories (contents only, keep dirs for Keil)
+Listings/*
+Objects/*
+!Listings/.gitkeep
+!Objects/.gitkeep
